@@ -6,14 +6,16 @@
 
 ### ✨ Merhaba, ben Edanur!
 
-- 🎓 **Konya Teknik Üniversitesi** — **Yapay Zeka ve Makine Öğrenmesi** bölümü **3. sınıf** öğrencisiyim.
+- 🎓 **Konya Teknik Üniversitesi** — **[Bölüm Adın]** bölümü **3. sınıf** öğrencisiyim.
 - 🧠 **Makine öğrenmesi**, **derin öğrenme**, **yapay sinir ağları** ve **görüntü işleme** alanlarında çalışmalar yürütüyorum.
 - 🤝 **Otonom ve çoklu sistem** projelerinde ekip çalışması yapıyor; **veri analizi**, **temel programlama iş akışları** ve **teknik Ar-Ge dokümantasyonu** süreçlerine odaklanıyorum.
-- 📓 Öğrendiklerimi  ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
+- 📓 Öğrendiklerimi, notlarımı ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
 
 <br/>
 
-
+<div align="center">
+  <img src="./skills-marquee.svg" width="100%" alt="Çalışma ve Odak Alanlarım" />
+</div>
 
 <br/>
 
@@ -27,4 +29,5 @@
   <a href="https://github.com/EdanurLazoglu" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-ddd6fe?style=for-the-badge&logo=github&logoColor=1e293b" alt="GitHub" />
   </a>
-  
+ 
+</div>
