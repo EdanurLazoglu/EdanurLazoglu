@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Edanur Lazoğlu - AI & ML" />
+  <img src="./header.svg?v=4" width="100%" alt="Edanur Lazoğlu - AI & ML" />
 </div>
 
 <br/>
-<img src="./divider.svg?v=2" width="100%" alt="" />
+<img src="./divider.svg?v=4" width="100%" alt="" />
 <br/>
 
 ### ✨ Merhaba, ben Edanur!
@@ -16,7 +16,7 @@
 <br/>
 
 <div align="center">
-  <img src="./skills-marquee.svg?v=3" width="100%" alt="" />
+  <img src="./skills-marquee.svg?v=4" width="100%" alt="" />
 </div>
 
 <br/>
@@ -36,11 +36,11 @@
 </div>
 
 <br/>
-<img src="./divider.svg?v=2" width="100%" alt="" />
+<img src="./divider.svg?v=4" width="100%" alt="" />
 <br/>
 
 ### ✦ Kullandığım Teknolojiler
 
 <div align="center">
-  <img src="./tech-stack.svg" width="100%" alt="Kullandığım Teknolojiler" />
+  <img src="./tech-stack.svg?v=4" width="100%" alt="Kullandığım Teknolojiler" />
 </div>
