@@ -5,7 +5,7 @@
         font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
         font-size: 13.5px;
         font-weight: 600;
-        fill: #475569;
+        fill: #64748b;
         text-anchor: middle;
         letter-spacing: 0.3px;
       }
@@ -34,17 +34,12 @@
     </style>
   </defs>
 
-  
   <g class="s1">
     <text x="450" y="21" class="item-text">Makine Öğrenmesi &amp; Veri Analizi  •  Otonom / Çoklu Sistem Ekip Çalışması</text>
   </g>
-
-  
   <g class="s2">
     <text x="450" y="21" class="item-text">Temel Programlama &amp; İş Akışı  •  Teknik Ar-Ge &amp; Dokümantasyon</text>
   </g>
-
-  
   <g class="s3">
     <text x="450" y="21" class="item-text">Derin Öğrenme  •  Yapay Sinir Ağları  •  Görüntü İşleme</text>
   </g>
