@@ -1,94 +1,51 @@
-<svg width="100%" viewBox="0 0 900 62" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" viewBox="0 0 900 32" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ecfdf5" />
-      <stop offset="50%" stop-color="#eff6ff" />
-      <stop offset="100%" stop-color="#f5f3ff" />
-    </linearGradient>
-    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#86efac" />
-      <stop offset="50%" stop-color="#a5b4fc" />
-      <stop offset="100%" stop-color="#fbcfe8" />
-    </linearGradient>
-    <clipPath id="roundClip">
-      <rect width="900" height="62" rx="14" ry="14" />
-    </clipPath>
     <style>
-      .label-text {
-        font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-        font-size: 9.5px;
-        font-weight: 600;
-        fill: #64748b;
-        letter-spacing: 2px;
-      }
       .item-text {
         font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-        font-size: 13px;
+        font-size: 13.5px;
         font-weight: 600;
-        fill: #1e293b;
-        letter-spacing: 0.2px;
+        fill: #475569;
+        text-anchor: middle;
+        letter-spacing: 0.3px;
       }
-      .sep-dot { fill: #a5b4fc; }
 
       @keyframes slide1 {
-        0%      { opacity: 0; transform: translateX(-10px); }
-        7%, 27% { opacity: 1; transform: translateX(0px); }
-        33%     { opacity: 0; transform: translateX(10px); }
-        100%    { opacity: 0; transform: translateX(10px); }
+        0%      { opacity: 0; transform: translateY(6px); }
+        7%, 27% { opacity: 1; transform: translateY(0px); }
+        33%     { opacity: 0; transform: translateY(-6px); }
+        100%    { opacity: 0; transform: translateY(-6px); }
       }
       @keyframes slide2 {
-        0%, 31%  { opacity: 0; transform: translateX(-10px); }
-        38%, 60% { opacity: 1; transform: translateX(0px); }
-        66%      { opacity: 0; transform: translateX(10px); }
-        100%     { opacity: 0; transform: translateX(10px); }
+        0%, 31%  { opacity: 0; transform: translateY(6px); }
+        38%, 60% { opacity: 1; transform: translateY(0px); }
+        66%      { opacity: 0; transform: translateY(-6px); }
+        100%     { opacity: 0; transform: translateY(-6px); }
       }
       @keyframes slide3 {
-        0%, 64%  { opacity: 0; transform: translateX(-10px); }
-        71%, 93% { opacity: 1; transform: translateX(0px); }
-        100%     { opacity: 0; transform: translateX(10px); }
-      }
-      @keyframes progressLine {
-        0%   { transform: scaleX(0); }
-        100% { transform: scaleX(1); }
+        0%, 64%  { opacity: 0; transform: translateY(6px); }
+        71%, 93% { opacity: 1; transform: translateY(0px); }
+        100%     { opacity: 0; transform: translateY(-6px); }
       }
 
       .s1 { animation: slide1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
       .s2 { animation: slide2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
       .s3 { animation: slide3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-      .prog { transform-origin: 36px 52px; animation: progressLine 4s linear infinite; }
     </style>
   </defs>
 
-  <g clip-path="url(#roundClip)">
-    <rect width="900" height="62" fill="url(#bgGrad)" />
-    <rect x="0.75" y="0.75" width="898.5" height="60.5" rx="13.5" fill="none" stroke="#c7d2fe" stroke-width="0.9" opacity="0.55" />
+  
+  <g class="s1">
+    <text x="450" y="21" class="item-text">Makine Öğrenmesi &amp; Veri Analizi  •  Otonom / Çoklu Sistem Ekip Çalışması</text>
+  </g>
 
-    <text x="36" y="21" class="label-text">ÇALIŞMA &amp; ODAK ALANLARIM</text>
+  
+  <g class="s2">
+    <text x="450" y="21" class="item-text">Temel Programlama &amp; İş Akışı  •  Teknik Ar-Ge &amp; Dokümantasyon</text>
+  </g>
 
-    <g class="s1">
-      <circle cx="40" cy="38" r="2.8" fill="#86efac" />
-      <text x="52" y="42" class="item-text">Makine Öğrenmesi &amp; Veri Analizi</text>
-      <circle cx="298" cy="38" r="2" class="sep-dot" />
-      <text x="314" y="42" class="item-text">Otonom / Çoklu Sistem Ekip Çalışması</text>
-    </g>
-
-    <g class="s2">
-      <circle cx="40" cy="38" r="2.8" fill="#a5b4fc" />
-      <text x="52" y="42" class="item-text">Temel Programlama &amp; İş Akışı</text>
-      <circle cx="290" cy="38" r="2" class="sep-dot" />
-      <text x="306" y="42" class="item-text">Teknik Ar-Ge &amp; Dokümantasyon</text>
-    </g>
-
-    <g class="s3">
-      <circle cx="40" cy="38" r="2.8" fill="#fbcfe8" />
-      <text x="52" y="42" class="item-text">Derin Öğrenme</text>
-      <circle cx="176" cy="38" r="2" class="sep-dot" />
-      <text x="192" y="42" class="item-text">Yapay Sinir Ağları</text>
-      <circle cx="338" cy="38" r="2" class="sep-dot" />
-      <text x="354" y="42" class="item-text">Görüntü İşleme</text>
-    </g>
-
-    <line x1="36" y1="52" x2="864" y2="52" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round" />
-    <line class="prog" x1="36" y1="52" x2="864" y2="52" stroke="url(#barGrad)" stroke-width="1.5" stroke-linecap="round" />
+  
+  <g class="s3">
+    <text x="450" y="21" class="item-text">Derin Öğrenme  •  Yapay Sinir Ağları  •  Görüntü İşleme</text>
   </g>
 </svg>
