@@ -3,26 +3,6 @@
 </div>
 
 <br/>
-<img src="./divider.svg?v=4" width="100%" alt="" />
-<br/>
-
-### ✨ Merhaba, ben Edanur!
-
-- 🎓 **Konya Teknik Üniversitesi** — **Yapay Zeka ve Makine Öğrenmesi** bölümü **3. sınıf** öğrencisiyim.
-- 🧠 **Makine öğrenmesi**, **derin öğrenme**, **yapay sinir ağları** ve **görüntü işleme** alanlarında çalışmalar yürütüyorum.
-- 🤝 **Otonom ve çoklu sistem** projelerinde ekip çalışması yapıyor; **veri analizi**, **temel programlama iş akışları** ve **teknik Ar-Ge dokümantasyonu** süreçlerine odaklanıyorum.
-- 📓 Öğrendiklerimi, notlarımı ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
-
-<br/>
-<img src="./divider.svg?v=4" width="100%" alt="" />
-<br/>
-<br/>
-
-<div align="center">
-  <img src="./skills-marquee.svg?v=4" width="100%" alt="" />
-</div>
-
-<br/>
 
 <div align="center">
   <a href="mailto:edaa.lzgll@gmail.com">
@@ -36,7 +16,26 @@
   <a href="https://github.com/EdanurLazoglu" target="_blank">
     <img src="./btn-github.svg" alt="GitHub" />
   </a>
+  &nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&color=a5b4fc&style=flat-square" height="32" alt="Ziyaret Sayısı" />
 </div>
+
+<br/>
+
+<div align="center">
+  <img src="./skills-marquee.svg?v=4" width="100%" alt="" />
+</div>
+
+<br/>
+<img src="./divider.svg?v=4" width="100%" alt="" />
+<br/>
+
+### ✨ Merhaba, ben Edanur!
+
+- 🎓 **Konya Teknik Üniversitesi** — **Yapay Zeka ve Makine Öğrenmesi** bölümü **3. sınıf** öğrencisiyim.
+- 🧠 **Makine öğrenmesi**, **derin öğrenme**, **yapay sinir ağları** ve **görüntü işleme** alanlarında çalışmalar yürütüyorum.
+- 🤝 **Otonom ve çoklu sistem** projelerinde ekip çalışması yapıyor; **veri analizi**, **temel programlama iş akışları** ve **teknik Ar-Ge dokümantasyonu** süreçlerine odaklanıyorum.
+- 📓 Öğrendiklerimi, notlarımı ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
 
 <br/>
 <img src="./divider.svg?v=4" width="100%" alt="" />
