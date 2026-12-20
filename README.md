@@ -5,9 +5,9 @@
 <br/>
 
 <div align="center">
-  <a href="mailto:edaa.lzgll@gmail.com">
-    <img src="./btn-email.svg" alt="E-posta" />
-  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=edaa.lzgll@gmail.com" target="_blank">
+  <img src="./btn-email.svg" alt="E-posta" />
+</a>
   &nbsp;&nbsp;
   <a href="https://linkedin.com/in/edanurlazoglu" target="_blank">
     <img src="./btn-linkedin.svg?v=2" alt="LinkedIn" />
