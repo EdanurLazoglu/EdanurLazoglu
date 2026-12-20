@@ -13,9 +13,7 @@
 
 <br/>
 
-<div align="center">
-  <img src="./skills-marquee.svg" width="100%" alt="Çalışma ve Odak Alanlarım" />
-</div>
+
 
 <br/>
 
