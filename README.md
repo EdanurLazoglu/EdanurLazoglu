@@ -14,6 +14,9 @@
 - 📓 Öğrendiklerimi, notlarımı ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
 
 <br/>
+<img src="./divider.svg?v=4" width="100%" alt="" />
+<br/>
+<br/>
 
 <div align="center">
   <img src="./skills-marquee.svg?v=4" width="100%" alt="" />
