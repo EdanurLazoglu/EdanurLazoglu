@@ -1,1 +1,11 @@
 
+<svg width="136" height="36" viewBox="0 0 136 36" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="134.5" height="34.5" rx="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2" />
+  <g transform="translate(18, 9)" fill="#2563eb">
+    <rect x="1" y="1" width="16" height="16" rx="3.5" fill="none" stroke="#2563eb" stroke-width="1.5" />
+    <circle cx="5.6" cy="6.2" r="1.1" />
+    <rect x="4.7" y="8.4" width="1.8" height="5.2" rx="0.4" />
+    <path d="M8.5 8.4h1.7v0.8c0.4-0.6 1-0.9 1.9-0.9 1.4 0 2.2 0.9 2.2 2.5v2.8h-1.8v-2.5c0-0.8-0.4-1.2-1.1-1.2s-1.1 0.5-1.1 1.2v2.5H8.5V8.4z" />
+  </g>
+  <text x="46" y="22.5" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#1e293b">LinkedIn</text>
+</svg>
