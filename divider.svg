@@ -1,19 +1,47 @@
-<svg width="100%" viewBox="0 0 900 24" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" viewBox="0 0 900 28" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0" />
-      <stop offset="25%" stop-color="#86efac" stop-opacity="0.75" />
-      <stop offset="50%" stop-color="#a5b4fc" stop-opacity="0.85" />
-      <stop offset="75%" stop-color="#fbcfe8" stop-opacity="0.75" />
-      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0" />
+    <linearGradient id="flL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0" />
+      <stop offset="55%" stop-color="#a5b4fc" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0.8" />
     </linearGradient>
-    <style>
-      @keyframes flow {
-        to { stroke-dashoffset: -40; }
-      }
-      .w { stroke-dasharray: 8 6; animation: flow 6s linear infinite; }
-    </style>
+    <linearGradient id="flR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.8" />
+      <stop offset="45%" stop-color="#a5b4fc" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0" />
+    </linearGradient>
+
+    <g id="petal">
+      <path d="M 0 0 C -2.8 -2.2 -3.2 -6.8 0 -8.2 C 3.2 -6.8 2.8 -2.2 0 0 Z" />
+    </g>
+
+    <g id="flower">
+      <use href="#petal" transform="rotate(0)" />
+      <use href="#petal" transform="rotate(72)" />
+      <use href="#petal" transform="rotate(144)" />
+      <use href="#petal" transform="rotate(216)" />
+      <use href="#petal" transform="rotate(288)" />
+    </g>
   </defs>
-  <path d="M 80 12 Q 155 4 230 12 T 380 12 T 530 12 T 680 12 T 820 12" fill="none" stroke="url(#waveGrad)" stroke-width="1.3" stroke-linecap="round" />
-  <path class="w" d="M 80 12 Q 155 20 230 12 T 380 12 T 530 12 T 680 12 T 820 12" fill="none" stroke="url(#waveGrad)" stroke-width="1" opacity="0.55" />
+
+  <line x1="90" y1="14" x2="404" y2="14" stroke="url(#flL)" stroke-width="1.1" stroke-linecap="round" />
+  <line x1="496" y1="14" x2="810" y2="14" stroke="url(#flR)" stroke-width="1.1" stroke-linecap="round" />
+
+  
+  <g transform="translate(422, 14) scale(0.75) rotate(-18)">
+    <use href="#flower" fill="#a5b4fc" fill-opacity="0.85" />
+    <circle cx="0" cy="0" r="2" fill="#f8fafc" />
+  </g>
+
+  
+  <g transform="translate(450, 14) scale(0.95)">
+    <use href="#flower" fill="#a5b4fc" fill-opacity="0.95" />
+    <circle cx="0" cy="0" r="2.2" fill="#f8fafc" />
+  </g>
+
+  
+  <g transform="translate(478, 14) scale(0.75) rotate(18)">
+    <use href="#flower" fill="#a5b4fc" fill-opacity="0.85" />
+    <circle cx="0" cy="0" r="2" fill="#f8fafc" />
+  </g>
 </svg>
