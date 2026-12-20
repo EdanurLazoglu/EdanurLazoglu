@@ -17,7 +17,7 @@
     <img src="./btn-github.svg" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&color=a5b4fc&style=flat-square" height="32" alt="Ziyaret Sayısı" />
+ <img [https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=dbeafe&labelColor=f5f3ff](https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=dbeafe&labelColor=f5f3ff)="https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=ddd6fe&labelColor=ecfdf5" height="28" alt="Ziyaret Sayısı" />
 </div>
 
 <br/>
