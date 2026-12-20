@@ -3,7 +3,7 @@
 </div>
 
 <br/>
-<img src="./divider.svg" width="100%" alt="" />
+<img src="./divider.svg?v=2" width="100%" alt="" />
 <br/>
 
 ### ✨ Merhaba, ben Edanur!
@@ -14,7 +14,7 @@
 - 📓 Öğrendiklerimi, notlarımı ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
 
 <br/>
-<img src="./divider.svg" width="100%" alt="" />
+<img src="./divider.svg?v=2" width="100%" alt="" />
 <br/>
 
 <div align="center">
@@ -22,7 +22,7 @@
 </div>
 
 <br/>
-<img src="./divider.svg" width="100%" alt="" />
+<img src="./divider.svg?v=2" width="100%" alt="" />
 <br/>
 
 <div align="center">
