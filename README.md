@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <a href="edaa.lzgll@gmail.com">
+  <a href="mailto:edaa.lzgll@gmail.com">
     <img src="./btn-email.svg" alt="E-posta" />
   </a>
   &nbsp;&nbsp;
