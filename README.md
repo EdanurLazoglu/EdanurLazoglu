@@ -38,3 +38,12 @@
     <img src="https://img.shields.io/badge/GitHub-Projeler-f5f3ff?style=flat&logo=github&logoColor=6d28d9&labelColor=ede9fe" height="28" alt="GitHub" />
   </a>
 </div>
+<br/>
+<img src="./divider.svg?v=2" width="100%" alt="" />
+<br/>
+
+### ✦ Kullandığım Teknolojiler
+
+<div align="center">
+  <img src="./tech-stack.svg" width="100%" alt="Kullandığım Teknolojiler" />
+</div>
