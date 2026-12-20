@@ -17,7 +17,7 @@
     <img src="./btn-github.svg" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=ddd6fe&labelColor=ecfdf5" height="28" alt="Ziyaret Sayısı" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=EdanurLazoglu.EdanurLazoglu&left_color=ecfdf5&right_color=ddd6fe&left_text=Ziyaret&style=for-the-badge" height="28" alt="Ziyaret Sayısı" />
 </div>
 
 <br/>
