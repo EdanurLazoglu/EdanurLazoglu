@@ -6,7 +6,7 @@
 
 ### ✨ Merhaba, ben Edanur!
 
-- 🎓 **Konya Teknik Üniversitesi** — **[Bölüm Adın]** bölümü **3. sınıf** öğrencisiyim.
+- 🎓 **Konya Teknik Üniversitesi** — **Yapay Zeka ve  Makine Öğrenmesi** bölümü **3. sınıf** öğrencisiyim.
 - 🧠 **Makine öğrenmesi**, **derin öğrenme**, **yapay sinir ağları** ve **görüntü işleme** alanlarında çalışmalar yürütüyorum.
 - 🤝 **Otonom ve çoklu sistem** projelerinde ekip çalışması yapıyor; **veri analizi**, **temel programlama iş akışları** ve **teknik Ar-Ge dokümantasyonu** süreçlerine odaklanıyorum.
 - 📓 Öğrendiklerimi, notlarımı ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
