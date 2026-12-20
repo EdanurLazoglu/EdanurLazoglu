@@ -1,14 +1,11 @@
-<svg width="100%" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ecfdf5" />
       <stop offset="50%" stop-color="#eff6ff" />
       <stop offset="100%" stop-color="#f5f3ff" />
     </linearGradient>
-
-    <clipPath id="roundClip">
-      <rect width="900" height="300" rx="22" ry="22" />
-    </clipPath>
 
     <style>
       .cat-title {
@@ -16,108 +13,103 @@
         font-size: 13.5px;
         font-weight: 700;
         fill: #334155;
-        letter-spacing: 0.3px;
+        letter-spacing: 0.25px;
       }
       .pill-text {
         font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-        font-size: 12.5px;
+        font-size: 12px;
         font-weight: 600;
         fill: #1e293b;
         text-anchor: middle;
       }
-      @keyframes twinkle {
-        0%, 100% { opacity: 0.35; transform: scale(0.85); }
-        50% { opacity: 1; transform: scale(1.15); }
-      }
-      .star {
-        transform-origin: center;
-        transform-box: fill-box;
-        animation: twinkle 3.6s ease-in-out infinite;
-      }
     </style>
   </defs>
 
-  <g clip-path="url(#roundClip)">
-    <rect width="900" height="300" fill="url(#bgGrad)" />
-    <rect x="0.75" y="0.75" width="898.5" height="298.5" rx="21.5" fill="none" stroke="#c7d2fe" stroke-width="1" opacity="0.6" />
+  
+  <g transform="translate(0, 4)">
+    <rect x="0.75" y="0.75" width="284.5" height="210.5" rx="20" fill="url(#bgGrad)" stroke="#c7d2fe" stroke-width="1" opacity="0.98" />
+    <line x1="22" y1="1.5" x2="264" y2="1.5" stroke="#fbcfe8" stroke-width="2.5" stroke-linecap="round" />
 
-    <path class="star" d="M 852 38 L 854.5 45 L 861.5 47.5 L 854.5 50 L 852 57 L 849.5 50 L 842.5 47.5 L 849.5 45 Z" fill="#a5b4fc" opacity="0.8" />
-    <circle class="star" cx="826" cy="58" r="2.6" fill="#fbcfe8" />
+    <circle cx="28" cy="36" r="4" fill="#f472b6" opacity="0.8" />
+    <text x="40" y="40.5" class="cat-title">Yapay Zekâ &amp; Veri Bilimi</text>
 
-    
-    <g transform="translate(36, 42)">
-      <circle cx="6" cy="-4" r="4" fill="#f472b6" opacity="0.75" />
-      <text x="18" y="0" class="cat-title">Yapay Zekâ &amp; Veri Bilimi</text>
+    <g transform="translate(22, 66)">
+      <rect x="0" y="0" width="114" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#c7d2fe" stroke-width="1" />
+      <circle cx="15" cy="16" r="3.2" fill="#818cf8" />
+      <text x="63" y="20.5" class="pill-text">Scikit-learn</text>
 
-      <g transform="translate(0, 16)">
-        <rect x="0" y="0" width="118" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#c7d2fe" stroke-width="1" />
-        <circle cx="16" cy="16" r="3.5" fill="#818cf8" />
-        <text x="65" y="20.5" class="pill-text">Scikit-learn</text>
+      <rect x="124" y="0" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#bbf7d0" stroke-width="1" />
+      <circle cx="139" cy="16" r="3.2" fill="#34d399" />
+      <text x="176" y="20.5" class="pill-text">NumPy</text>
 
-        <rect x="130" y="0" width="96" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#bbf7d0" stroke-width="1" />
-        <circle cx="146" cy="16" r="3.5" fill="#34d399" />
-        <text x="185" y="20.5" class="pill-text">NumPy</text>
-
-        <rect x="238" y="0" width="96" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#fbcfe8" stroke-width="1" />
-        <circle cx="254" cy="16" r="3.5" fill="#f472b6" />
-        <text x="293" y="20.5" class="pill-text">Pandas</text>
-      </g>
+      <rect x="0" y="44" width="96" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#fbcfe8" stroke-width="1" />
+      <circle cx="15" cy="60" r="3.2" fill="#f472b6" />
+      <text x="54" y="64.5" class="pill-text">Pandas</text>
     </g>
+  </g>
 
-    
-    <g transform="translate(36, 128)">
-      <circle cx="6" cy="-4" r="4" fill="#34d399" opacity="0.8" />
-      <text x="18" y="0" class="cat-title">Otonom Sistemler, Robotik &amp; Arayüz</text>
+  
+  <g transform="translate(307, 4)">
+    <rect x="0.75" y="0.75" width="284.5" height="210.5" rx="20" fill="url(#bgGrad)" stroke="#c7d2fe" stroke-width="1" opacity="0.98" />
+    <line x1="22" y1="1.5" x2="264" y2="1.5" stroke="#86efac" stroke-width="2.5" stroke-linecap="round" />
 
-      <g transform="translate(0, 16)">
-        <rect x="0" y="0" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#bbf7d0" stroke-width="1" />
-        <circle cx="16" cy="16" r="3.5" fill="#34d399" />
-        <text x="48" y="20.5" class="pill-text">PyQt</text>
+    <circle cx="28" cy="36" r="4" fill="#34d399" opacity="0.85" />
+    <text x="40" y="40.5" class="cat-title">Otonom Sistemler &amp; Robotik</text>
 
-        <rect x="96" y="0" width="90" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#bfdbfe" stroke-width="1" />
-        <circle cx="112" cy="16" r="3.5" fill="#60a5fa" />
-        <text x="148" y="20.5" class="pill-text">ROS 2</text>
+    <g transform="translate(22, 66)">
+      <rect x="0" y="0" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#bbf7d0" stroke-width="1" />
+      <circle cx="15" cy="16" r="3.2" fill="#34d399" />
+      <text x="48" y="20.5" class="pill-text">PyQt</text>
 
-        <rect x="198" y="0" width="88" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#fbcfe8" stroke-width="1" />
-        <circle cx="214" cy="16" r="3.5" fill="#f472b6" />
-        <text x="249" y="20.5" class="pill-text">Linux</text>
-      </g>
+      <rect x="94" y="0" width="88" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#bfdbfe" stroke-width="1" />
+      <circle cx="109" cy="16" r="3.2" fill="#60a5fa" />
+      <text x="144" y="20.5" class="pill-text">ROS 2</text>
+
+      <rect x="0" y="44" width="86" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#fbcfe8" stroke-width="1" />
+      <circle cx="15" cy="60" r="3.2" fill="#f472b6" />
+      <text x="49" y="64.5" class="pill-text">Linux</text>
     </g>
+  </g>
 
-    
-    <g transform="translate(36, 214)">
-      <circle cx="6" cy="-4" r="4" fill="#818cf8" opacity="0.8" />
-      <text x="18" y="0" class="cat-title">Diller &amp; Araçlar</text>
+  
+  <g transform="translate(614, 4)">
+    <rect x="0.75" y="0.75" width="284.5" height="210.5" rx="20" fill="url(#bgGrad)" stroke="#c7d2fe" stroke-width="1" opacity="0.98" />
+    <line x1="22" y1="1.5" x2="264" y2="1.5" stroke="#a5b4fc" stroke-width="2.5" stroke-linecap="round" />
 
-      <g transform="translate(0, 16)">
-        <rect x="0" y="0" width="94" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#bfdbfe" stroke-width="1" />
-        <circle cx="16" cy="16" r="3.5" fill="#60a5fa" />
-        <text x="54" y="20.5" class="pill-text">Python</text>
+    <circle cx="28" cy="36" r="4" fill="#818cf8" opacity="0.85" />
+    <text x="40" y="40.5" class="cat-title">Diller &amp; Araçlar</text>
 
-        <rect x="106" y="0" width="102" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#fbcfe8" stroke-width="1" />
-        <circle cx="122" cy="16" r="3.5" fill="#f472b6" />
-        <text x="164" y="20.5" class="pill-text">MATLAB</text>
+    <g transform="translate(22, 62)">
+      
+      <rect x="0" y="0" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#bfdbfe" stroke-width="1" />
+      <circle cx="14" cy="16" r="3" fill="#60a5fa" />
+      <text x="48" y="20.5" class="pill-text">Python</text>
 
-        <rect x="220" y="0" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#ddd6fe" stroke-width="1" />
-        <circle cx="236" cy="16" r="3.5" fill="#a78bfa" />
-        <text x="265" y="20.5" class="pill-text">C++</text>
+      <rect x="92" y="0" width="90" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#fbcfe8" stroke-width="1" />
+      <circle cx="106" cy="16" r="3" fill="#f472b6" />
+      <text x="143" y="20.5" class="pill-text">MATLAB</text>
 
-        <rect x="308" y="0" width="70" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#bbf7d0" stroke-width="1" />
-        <circle cx="324" cy="16" r="3.5" fill="#34d399" />
-        <text x="350" y="20.5" class="pill-text">Git</text>
+      <rect x="190" y="0" width="60" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#ddd6fe" stroke-width="1" />
+      <circle cx="204" cy="16" r="3" fill="#a78bfa" />
+      <text x="225" y="20.5" class="pill-text">C++</text>
 
-        <rect x="390" y="0" width="94" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#c7d2fe" stroke-width="1" />
-        <circle cx="406" cy="16" r="3.5" fill="#818cf8" />
-        <text x="444" y="20.5" class="pill-text">GitHub</text>
+      
+      <rect x="0" y="42" width="62" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#bbf7d0" stroke-width="1" />
+      <circle cx="14" cy="58" r="3" fill="#34d399" />
+      <text x="37" y="62.5" class="pill-text">Git</text>
 
-        <rect x="496" y="0" width="102" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#bfdbfe" stroke-width="1" />
-        <circle cx="512" cy="16" r="3.5" fill="#60a5fa" />
-        <text x="554" y="20.5" class="pill-text">VS Code</text>
+      <rect x="70" y="42" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#c7d2fe" stroke-width="1" />
+      <circle cx="84" cy="58" r="3" fill="#818cf8" />
+      <text x="118" y="62.5" class="pill-text">GitHub</text>
 
-        <rect x="610" y="0" width="98" height="32" rx="16" fill="#ffffff" fill-opacity="0.75" stroke="#fbcfe8" stroke-width="1" />
-        <circle cx="626" cy="16" r="3.5" fill="#f472b6" />
-        <text x="666" y="20.5" class="pill-text">Jupyter</text>
-      </g>
+      <rect x="162" y="42" width="88" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#bfdbfe" stroke-width="1" />
+      <circle cx="176" cy="58" r="3" fill="#60a5fa" />
+      <text x="212" y="62.5" class="pill-text">VS Code</text>
+
+      
+      <rect x="0" y="84" width="90" height="32" rx="16" fill="#ffffff" fill-opacity="0.8" stroke="#fbcfe8" stroke-width="1" />
+      <circle cx="14" cy="100" r="3" fill="#f472b6" />
+      <text x="51" y="104.5" class="pill-text">Jupyter</text>
     </g>
   </g>
 </svg>
