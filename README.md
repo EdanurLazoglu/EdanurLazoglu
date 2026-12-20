@@ -17,7 +17,7 @@
     <img src="./btn-github.svg" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
- <img [https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=dbeafe&labelColor=f5f3ff](https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=dbeafe&labelColor=f5f3ff)="https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=ddd6fe&labelColor=ecfdf5" height="28" alt="Ziyaret Sayısı" />
+  <img src="https://komarev.com/ghpvc/?username=EdanurLazoglu&label=Ziyaret&style=flat&color=ddd6fe&labelColor=ecfdf5" height="28" alt="Ziyaret Sayısı" />
 </div>
 
 <br/>
@@ -44,5 +44,5 @@
 ### ✦ Kullandığım Teknolojiler
 
 <div align="center">
-<img src="./tech-stack.svg?v=6" width="100%" alt="Kullandığım Teknolojiler" />
+  <img src="./tech-stack.svg?v=6" width="100%" alt="Kullandığım Teknolojiler" />
 </div>
