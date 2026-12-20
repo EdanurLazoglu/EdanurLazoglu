@@ -27,7 +27,7 @@
 </div>
 
 <br/>
-<img src="./divider.svg?v=4" width="100%" alt="" />
+<img src="./divider.svg?v=8" width="100%" alt="" />
 <br/>
 
 ### ✨ Merhaba, ben Edanur!
