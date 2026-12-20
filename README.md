@@ -44,5 +44,5 @@
 ### ✦ Kullandığım Teknolojiler
 
 <div align="center">
-  <img src="./tech-stack.svg?v=4" width="100%" alt="Kullandığım Teknolojiler" />
+<img src="./tech-stack.svg?v=6" width="100%" alt="Kullandığım Teknolojiler" />
 </div>
