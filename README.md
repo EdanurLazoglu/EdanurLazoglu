@@ -14,15 +14,11 @@
 - 📓 Öğrendiklerimi, notlarımı ve geliştirdiğim projeleri bu profilde bir araya getiriyorum.
 
 <br/>
-<img src="./divider.svg?v=2" width="100%" alt="" />
-<br/>
 
 <div align="center">
-  <img src="./skills-marquee.svg" width="88%" alt="Çalışma ve Odak Alanlarım" />
+  <img src="./skills-marquee.svg?v=3" width="100%" alt="" />
 </div>
 
-<br/>
-<img src="./divider.svg?v=2" width="100%" alt="" />
 <br/>
 
 <div align="center">
@@ -38,6 +34,7 @@
     <img src="https://img.shields.io/badge/GitHub-Projeler-f5f3ff?style=flat&logo=github&logoColor=6d28d9&labelColor=ede9fe" height="28" alt="GitHub" />
   </a>
 </div>
+
 <br/>
 <img src="./divider.svg?v=2" width="100%" alt="" />
 <br/>
