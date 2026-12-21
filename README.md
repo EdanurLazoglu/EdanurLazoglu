@@ -13,10 +13,6 @@
     <img src="./btn-linkedin.svg?v=2" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/EdanurLazoglu" target="_blank">
-    <img src="./btn-github.svg" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
   <img src="https://visitor-badge.laobi.icu/badge?page_id=EdanurLazoglu.EdanurLazoglu&left_color=ecfdf5&right_color=ddd6fe&left_text=Ziyaret&style=for-the-badge" height="28" alt="Ziyaret Sayısı" />
 </div>
 
